@@ -1,0 +1,26 @@
+zone_code,macro_region,territory_name,regional_head
+ZN-01,North Zone,Delhi NCR,Rajesh Sharma
+ZN-02,North Zone,Punjab & Haryana,Simran Kaur
+ZN-03,North Zone,Uttar Pradesh,Amitabh Verma
+ZN-04,West Zone,Maharashtra,Priya Deshmukh
+ZN-05,West Zone,Gujarat,Kiran Patel
+ZN-06,West Zone,Rajasthan,Vikram Rathore
+ZN-07,South Zone,Karnataka,Karthik Nair
+ZN-08,South Zone,Tamil Nadu,Meenakshi Sundaram
+ZN-09,South Zone,Telangana & AP,Srinivas Rao
+ZN-10,South Zone,Kerala,Anjali Menon
+ZN-11,East Zone,West Bengal,Sourav Chatterjee
+ZN-12,East Zone,Odisha,Debashish Mohanty
+ZN-13,East Zone,Bihar & Jharkhand,Manish Kumar
+ZN-14,Central Zone,Madhya Pradesh,Neha Tiwari
+ZN-15,Central Zone,Chhattisgarh,Alok Pandey
+ZN-16,North-East,Assam,Bikram Gogoi
+ZN-17,North-East,Meghalaya & Tripura,Lakshmi Das
+ZN-04,west zone,Maharashtra ,Priya Deshmukh
+ZN-07,SOUTH ZONE,Karnataka,K. Nair
+ZN-18,International,UAE & Middle East,Tariq Al-Mansoor
+ZN-19,International,Singapore,Wei Jie Tan
+ZN-20,North Zone,Uttarakhand,Deepak Joshi
+ZN-21,West Zone,Goa,Melissa D'Souza
+ZN-22,South Zone,Puducherry,
+ZN-99,Unassigned,Unknown,N/A

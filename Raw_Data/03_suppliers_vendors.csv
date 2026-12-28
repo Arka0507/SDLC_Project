@@ -1,0 +1,251 @@
+supplier_id,vendor_name,contact_email,country,avg_lead_time_days,reliability_score,payment_terms
+SUP-501,Global Prime Supplies 1,sales1@vendor1.com,India,7.0,-1.0,Advance
+SUP-502,Global Apparel Supplies 2,sales2@vendor2.com,China,7.0,5 stars,NET-30
+SUP-503,Global Tech Supplies 3,sales3@vendor3.com,USA,999.0,-1.0,Advance
+SUP-504,  Global Tech Supplies 4 ,sales4@vendor4.com,IND,999.0,,COD
+SUP-505,Global Home Supplies 5,sales5@vendor5.com,India,,2.8,Advance
+SUP-506,global home supplies 6,sales6@vendor6.com,BANGLADESH,5.0,6.5,
+SUP-507,Global Apex Supplies 7,sales7@vendor7.com,IND,21.0,,COD
+SUP-508,Global Home Supplies 8,sales8@vendor8.com,IND,7.0,-1.0,Net 30
+SUP-509,Global Apex Supplies 9,sales9@vendor9.com,IND,14.0,6.5,
+SUP-510,Global Lifestyle Supplies 10,sales10@vendor10.com,USA,14.0,5 stars,Advance
+SUP-511,Global Apex Supplies 11,sales11@vendor11.com,IND,21.0,4.0,Net 60
+SUP-512,global home supplies 12,sales12@vendor12.com,ind  ,999.0,-1.0,Net 60
+SUP-513,Global Apparel Supplies 13,sales13@vendor13.com,IND,999.0,5 stars,NET-30
+SUP-514,Global Tech Supplies 14,sales14@vendor14.com,USA,5.0,6.5,Net 60
+SUP-515,NULL,sales15@vendor15.com,IND,10.0,5 stars,Net 30
+SUP-516,Global Home Supplies 16,sales16@vendor16.com,USA  ,5.0,-1.0,Advance
+SUP-517,Global Lifestyle Supplies 17,sales17@vendor17.com,China,21.0,6.5,Advance
+SUP-518,Global Home Supplies 18,sales18@vendor18.com,Vietnam,21.0,6.5,
+SUP-519,Global Prime Supplies 19,sales19@vendor19.com,IND,14.0,,Advance
+SUP-520,Global Home Supplies 20,sales20@vendor20.com,China,5.0,3.8,Net 30
+SUP-521,Global Tech Supplies 21,sales21@vendor21.com,USA,5.0,6.5,Net 30
+SUP-522,GLOBAL HOME SUPPLIES 22,sales22@vendor22.com,Vietnam,,6.5,
+SUP-523,Global Apex Supplies 23,sales23@vendor23.com,India,5.0,5 stars,
+SUP-524,Global Apex Supplies 24,sales24@vendor24.com,IND,7.0,6.5,NET-30
+SUP-525,Global Home Supplies 25  ,sales25@vendor25.com,India  ,5.0,4.4,Net 60
+SUP-526,Global Prime Supplies 26,invalid-email,China,21.0,2.9,Net 60
+SUP-527,Global Apparel Supplies 27,sales27@vendor27.com,India,3.0,5 stars,Net 60
+SUP-528,Global Lifestyle Supplies 28,sales28@vendor28.com,Vietnam,10.0,4.5,NET-30
+SUP-529,Global Lifestyle Supplies 29,sales29@vendor29.com,USA,14.0,6.5,Net 30
+SUP-530,  Global Home Supplies 30 ,sales30@vendor30.com,Bangladesh,-2.0,,COD
+SUP-531,GLOBAL APPAREL SUPPLIES 31,sales31@vendor31.com,USA,10.0,3.5,COD
+SUP-532,Global Tech Supplies 32,sales32@vendor32.com,Vietnam,5.0,5 stars,
+SUP-533,Global Apparel Supplies 33,sales33@vendor33.com,China,21.0,-1.0,Net 30
+SUP-534,Global Lifestyle Supplies 34,sales34@vendor34.com,USA,,6.5,Net 60
+SUP-535,global home supplies 35,sales35@vendor35.com,India,21.0,6.5,COD
+SUP-536,GLOBAL APPAREL SUPPLIES 36,sales36@vendor36.com,Vietnam  ,10.0,2.7,Net 30
+SUP-537,global apex supplies 37,sales37@vendor37.com,India,3.0,6.5,Advance
+SUP-538,Global Apparel Supplies 38,sales38@vendor38.com,China,999.0,5 stars,NET-30
+SUP-539,Global Lifestyle Supplies 39,sales39@vendor39.com,IND,999.0,,Net 30
+SUP-540,Global Lifestyle Supplies 40,sales40@vendor40.com,Bangladesh,-2.0,-1.0,NET-30
+SUP-541,Global Prime Supplies 41,sales41@vendor41.com,China,3.0,5 stars,
+SUP-542,Global Prime Supplies 42,sales42@vendor42.com,IND,3.0,6.5,
+SUP-543,Global Apex Supplies 43,sales43@vendor43.com,China,21.0,4.8,COD
+SUP-544,  Global Tech Supplies 44 ,sales44@vendor44.com,Germany,14.0,2.9,NET-30
+SUP-545,Global Apex Supplies 45,sales45@vendor45.com,India,3.0,,Net 30
+SUP-546,Global Apparel Supplies 46,sales46@vendor46.com,Vietnam,21.0,6.5,COD
+SUP-547,Global Apparel Supplies 47,sales47@vendor47.com,India,21.0,,COD
+SUP-548,Global Prime Supplies 48,sales48@vendor48.com,USA,3.0,-1.0,
+SUP-549,Global Lifestyle Supplies 49,sales49@vendor49.com,ind,5.0,-1.0,Advance
+SUP-550,Global Lifestyle Supplies 50,sales50@vendor50.com,Germany,7.0,5 stars,Net 30
+SUP-551,GLOBAL HOME SUPPLIES 51,sales51@vendor51.com,India  ,3.0,-1.0,COD
+SUP-552,Global Apex Supplies 52,sales52@vendor52.com,China,999.0,5 stars,
+SUP-553,Global Home Supplies 53,sales53@vendor53.com,India,,-1.0,
+SUP-554,Global Apparel Supplies 54  ,sales54@vendor54.com,Bangladesh,999.0,3.0,
+SUP-555,Global Lifestyle Supplies 55,sales55@vendor55.com,China,,-1.0,
+SUP-556,Global Prime Supplies 56,none,IND,5.0,-1.0,Advance
+SUP-557,Global Lifestyle Supplies 57,sales57@vendor57.com,IND,10.0,3.7,Advance
+SUP-558,global apparel supplies 58  ,sales58@vendor58.com,IND,7.0,6.5,
+SUP-559,Global Lifestyle Supplies 59,sales59@vendor59.com,India,5.0,,Advance
+SUP-560,Global Prime Supplies 60,sales60@vendor60.com,Germany,5.0,6.5,NET-30
+SUP-561,global prime supplies 61,sales61@vendor61.com,usa,-2.0,5 stars,Net 30
+SUP-562,Global Tech Supplies 62,sales62@vendor62.com,IND,999.0,-1.0,
+SUP-563,  Global Home Supplies 63 ,sales63@vendor63.com,Bangladesh,999.0,-1.0,Net 30
+SUP-564,Global Home Supplies 64,sales64@vendor64.com,GERMANY,,4.5,Net 60
+SUP-565,Global Apex Supplies 65,sales65@vendor65.com,India,3.0,-1.0,Advance
+SUP-566,Global Prime Supplies 66,sales66@vendor66.com,IND,7.0,5 stars,Net 60
+SUP-567,Global Apex Supplies 67,sales67@vendor67.com,IND,10.0,6.5,Net 60
+SUP-568,Global Home Supplies 68,sales68@vendor68.com,IND,3.0,,
+SUP-569,Global Prime Supplies 69,sales69@vendor69.com,Vietnam,,5 stars,
+SUP-570,Global Home Supplies 70,sales70@vendor70.com,USA,5.0,-1.0,COD
+SUP-571,Global Apex Supplies 71,sales71@vendor71.com,Bangladesh,-2.0,6.5,Net 60
+SUP-572,Global Apex Supplies 72,sales72@vendor72.com,Germany,21.0,6.5,Net 60
+SUP-573,Global Apex Supplies 73,sales73@vendor73.com,USA,14.0,6.5,Net 60
+SUP-574,Global Home Supplies 74,sales74@vendor74.com,IND,14.0,-1.0,Advance
+SUP-575,GLOBAL PRIME SUPPLIES 75,sales75@vendor75.com,Bangladesh,10.0,5 stars,Net 60
+SUP-576,Global Tech Supplies 76,sales76@vendor76.com,India,21.0,6.5,COD
+SUP-577,Global Apparel Supplies 77,sales77@vendor77.com,nan,7.0,3.7,Net 60
+SUP-578,Global Prime Supplies 78,sales78@vendor78.com,USA,21.0,-1.0,COD
+SUP-579,Global Home Supplies 79,sales79@vendor79.com,Bangladesh,14.0,2.9,Advance
+SUP-580,Global Lifestyle Supplies 80,sales80@vendor80.com,india,21.0,6.5,Net 30
+SUP-581,  Global Prime Supplies 81 ,sales81@vendor81.com,India,-2.0,-1.0,COD
+SUP-582,Global Apparel Supplies 82,sales82@vendor82.com,USA,14.0,6.5,Advance
+SUP-583,Global Tech Supplies 83,sales83@vendor83.com,IND,5.0,,
+SUP-584,Global Prime Supplies 84,sales84@vendor84.com,,-2.0,3.2,Net 30
+SUP-585,Global Prime Supplies 85,sales85@vendor85.com,Bangladesh,999.0,2.9,Net 30
+SUP-586,Global Home Supplies 86,sales86@vendor86.com,IND,7.0,-1.0,Net 60
+SUP-587,Global Prime Supplies 87,sales87@vendor87.com,India,21.0,5 stars,Advance
+SUP-588,Global Tech Supplies 88,sales88@vendor88.com,India,999.0,6.5,
+SUP-589,Global Home Supplies 89,sales89@vendor89.com,China,999.0,5 stars,Advance
+SUP-590,Global Tech Supplies 90,sales90@vendor90.com,Germany,3.0,-1.0,COD
+SUP-591,Global Tech Supplies 91,sales91@vendor91.com,USA,,,COD
+SUP-592,Global Prime Supplies 92,none,  Vietnam ,3.0,6.5,
+SUP-593,Global Tech Supplies 93,sales93@vendor93.com,Bangladesh,-2.0,6.5,Net 30
+SUP-594,Global Prime Supplies 94,sales94@vendor94.com,USA,5.0,3.5,
+SUP-595,Global Tech Supplies 95,sales95@vendor95.com,Germany,999.0,-1.0,Net 30
+SUP-596,Global Tech Supplies 96,sales96@vendor96.com,GERMANY,5.0,6.5,
+SUP-597,Global Apparel Supplies 97,sales97@vendor97.com,IND,-2.0,,Net 30
+SUP-598,Global Lifestyle Supplies 98,sales98@vendor98.com,Germany,5.0,5 stars,COD
+SUP-599,Global Apex Supplies 99,sales99@vendor99.com,Germany,999.0,6.5,Advance
+SUP-600,global home supplies 100,sales100@vendor100.com,Germany,10.0,-1.0,
+SUP-601,Global Apparel Supplies 101,sales101@vendor101.com,USA,,6.5,
+SUP-602,Global Prime Supplies 102,sales102@vendor102.com,USA,21.0,-1.0,Advance
+SUP-603,Global Lifestyle Supplies 103,sales103@vendor103.com,China,3.0,3.8,Net 30
+SUP-604,Global Tech Supplies 104,sales104@vendor104.com,Germany,14.0,,Net 60
+SUP-605,Global Apex Supplies 105,sales105@vendor105.com,  USA ,,-1.0,COD
+SUP-606,Global Prime Supplies 106,sales106@vendor106.com,Vietnam  ,999.0,-1.0,
+SUP-607,Global Lifestyle Supplies 107,sales107@vendor107.com,India,,2.8,Net 60
+SUP-608,Global Apex Supplies 108,,Vietnam,21.0,,COD
+SUP-609,Global Lifestyle Supplies 109,sales109@vendor109.com,Vietnam,7.0,,Advance
+SUP-610,Global Tech Supplies 110,sales110@vendor110.com,germany,,4.6,Net 30
+SUP-611,Global Tech Supplies 111,sales111@vendor111.com,Bangladesh,-2.0,-1.0,NET-30
+SUP-612,Global Apparel Supplies 112,sales112@vendor112.com,China,,2.7,Advance
+SUP-613,Global Apex Supplies 113,sales113@vendor113.com,VIETNAM,5.0,5 stars,COD
+SUP-614,Global Home Supplies 114,sales114@vendor114.com,Bangladesh,5.0,6.5,COD
+SUP-615,Global Tech Supplies 115,sales115@vendor115.com,Vietnam,5.0,,Advance
+SUP-616,Global Lifestyle Supplies 116,sales116@vendor116.com,IND,-2.0,4.6,
+SUP-617,GLOBAL PRIME SUPPLIES 117  ,sales117@vendor117.com,India,21.0,4.9,NET-30
+SUP-618,Global Apparel Supplies 118,sales118@vendor118.com,China  ,10.0,,COD
+SUP-619,Global Home Supplies 119,sales119@vendor119.com,Vietnam,999.0,4.1,NET-30
+SUP-620,Global Lifestyle Supplies 120,sales120@vendor120.com,Germany,5.0,-1.0,Net 60
+SUP-621,Global Apex Supplies 121,sales121@vendor121.com,USA,3.0,6.5,NET-30
+SUP-622,Global Apex Supplies 122,sales122@vendor122.com,Germany,999.0,6.5,
+SUP-623,Global Apex Supplies 123,sales123@vendor123.com,India,5.0,,Advance
+SUP-624,Global Prime Supplies 124,sales124@vendor124.com,BANGLADESH,7.0,6.5,COD
+SUP-625,Global Lifestyle Supplies 125,sales125@vendor125.com,China,7.0,6.5,Net 60
+SUP-626,Global Home Supplies 126,sales126@vendor126.com,Bangladesh  ,999.0,-1.0,NET-30
+SUP-627,Global Apex Supplies 127,sales127@vendor127.com,China,5.0,,Net 30
+SUP-628,Global Prime Supplies 128,sales128@vendor128.com,,,6.5,Advance
+SUP-629,Global Apex Supplies 129,sales129@vendor129.com,IND,7.0,,
+SUP-630,Global Lifestyle Supplies 130,invalid-email,China,5.0,5 stars,COD
+SUP-631,Global Apparel Supplies 131,sales131@vendor131.com,USA,7.0,-1.0,Net 60
+SUP-632,Global Lifestyle Supplies 132,sales132@vendor132.com,IND,999.0,5 stars,Net 60
+SUP-633,Global Prime Supplies 133,,IND,21.0,,COD
+SUP-634,Global Prime Supplies 134,sales134@vendor134.com,Bangladesh,5.0,,Net 30
+SUP-635,Global Tech Supplies 135,sales135@vendor135.com,IND,-2.0,-1.0,
+SUP-636,Global Lifestyle Supplies 136  ,sales136@vendor136.com,Vietnam,5.0,-1.0,COD
+SUP-637,Global Lifestyle Supplies 137,sales137@vendor137.com,China,,2.8,COD
+SUP-638,Global Home Supplies 138,sales138@vendor138.com,Germany,-2.0,,NET-30
+SUP-639,Global Apex Supplies 139,sales139@vendor139.com,IND,14.0,5 stars,NET-30
+SUP-640,Global Apparel Supplies 140,sales140@vendor140.com,  Bangladesh ,,4.0,Net 30
+SUP-641,Global Prime Supplies 141,invalid-email,Usa,3.0,5 stars,COD
+SUP-642,Global Prime Supplies 142,invalid-email,,14.0,,Net 30
+SUP-643,Global Apex Supplies 143,sales143@vendor143.com,India,14.0,-1.0,COD
+SUP-644,Global Apparel Supplies 144,sales144@vendor144.com,Vietnam,21.0,-1.0,COD
+SUP-645,Global Prime Supplies 145,sales145@vendor145.com,USA,14.0,3.3,Net 60
+SUP-646,  Global Apex Supplies 146 ,,IND,21.0,5 stars,NET-30
+SUP-647,NULL,sales147@vendor147.com,India,-2.0,,COD
+SUP-648,Global Apparel Supplies 148,sales148@vendor148.com,China,7.0,-1.0,NET-30
+SUP-649,Global Prime Supplies 149,,Bangladesh,10.0,6.5,Net 30
+SUP-650,Global Lifestyle Supplies 150,sales150@vendor150.com,China,999.0,-1.0,Net 60
+SUP-651,global lifestyle supplies 151,sales151@vendor151.com,China,7.0,5 stars,
+SUP-652,Global Lifestyle Supplies 152,sales152@vendor152.com,Germany,3.0,6.5,NET-30
+SUP-653,Global Apparel Supplies 153,sales153@vendor153.com,Bangladesh,21.0,5 stars,Net 30
+SUP-654,Global Lifestyle Supplies 154,sales154@vendor154.com,bangladesh,14.0,,
+SUP-655,Global Lifestyle Supplies 155,sales155@vendor155.com,USA,,-1.0,
+SUP-656,Global Home Supplies 156,sales156@vendor156.com,India,5.0,-1.0,COD
+SUP-657,Global Apparel Supplies 157,sales157@vendor157.com,IND,10.0,,NET-30
+SUP-658,Global Apparel Supplies 158,sales158@vendor158.com,BANGLADESH,999.0,6.5,NET-30
+SUP-659,Global Prime Supplies 159,sales159@vendor159.com,Vietnam,21.0,-1.0,Net 60
+SUP-660,Global Apex Supplies 160,sales160@vendor160.com,CHINA,7.0,6.5,Advance
+SUP-661,global prime supplies 161,sales161@vendor161.com,Bangladesh,,5 stars,
+SUP-662,Global Tech Supplies 162,sales162@vendor162.com,Bangladesh,7.0,6.5,Advance
+SUP-663,Global Apparel Supplies 163,sales163@vendor163.com,Bangladesh,7.0,,NET-30
+SUP-664,Global Lifestyle Supplies 164,,ind,999.0,3.8,Net 30
+SUP-665,N/A,sales165@vendor165.com,germany,999.0,5 stars,COD
+SUP-666,Global Apex Supplies 166,sales166@vendor166.com,Bangladesh,-2.0,6.5,COD
+SUP-667,Global Home Supplies 167,sales167@vendor167.com,USA,14.0,,Advance
+SUP-668,GLOBAL TECH SUPPLIES 168,sales168@vendor168.com,Bangladesh,10.0,6.5,Advance
+SUP-669,Global Lifestyle Supplies 169,sales169@vendor169.com,ind,10.0,-1.0,Net 30
+SUP-670,Global Home Supplies 170,sales170@vendor170.com,China,,6.5,Net 30
+SUP-671,Global Prime Supplies 171,sales171@vendor171.com,Vietnam,10.0,3.7,COD
+SUP-672,Global Apex Supplies 172  ,sales172@vendor172.com,China,,5 stars,NET-30
+SUP-673,Global Tech Supplies 173,sales173@vendor173.com,CHINA,5.0,6.5,
+SUP-674,Global Tech Supplies 174,sales174@vendor174.com,Bangladesh,21.0,4.8,NET-30
+SUP-675,Global Apex Supplies 175,,Bangladesh,999.0,4.3,COD
+SUP-676,Global Apex Supplies 176,sales176@vendor176.com,china,7.0,-1.0,COD
+SUP-677,Global Lifestyle Supplies 177,sales177@vendor177.com,Germany,21.0,,COD
+SUP-678,Global Prime Supplies 178,sales178@vendor178.com,INDIA,-2.0,5 stars,Net 30
+SUP-679,Global Tech Supplies 179,sales179@vendor179.com,Germany,10.0,6.5,COD
+SUP-680,Global Apex Supplies 180  ,,USA,5.0,6.5,
+SUP-681,  global prime supplies 181 ,sales181@vendor181.com,India,3.0,-1.0,COD
+SUP-682,Global Prime Supplies 182,sales182@vendor182.com,Vietnam,10.0,6.5,Net 30
+SUP-683,Global Lifestyle Supplies 183,sales183@vendor183.com,Vietnam,7.0,,NET-30
+SUP-684,Global Apex Supplies 184,sales184@vendor184.com,Germany,-2.0,5 stars,Advance
+SUP-685,Global Home Supplies 185,sales185@vendor185.com,Vietnam,-2.0,2.5,
+SUP-686,  Global Prime Supplies 186 ,sales186@vendor186.com,Vietnam,14.0,,NET-30
+SUP-687,Global Apparel Supplies 187,sales187@vendor187.com,IND,5.0,,Net 30
+SUP-688,global lifestyle supplies 188,sales188@vendor188.com,BANGLADESH,14.0,,COD
+SUP-689,Global Tech Supplies 189,sales189@vendor189.com,Usa,3.0,5 stars,Advance
+SUP-690,global home supplies 190  ,none,Vietnam,,5 stars,Net 60
+SUP-691,Global Lifestyle Supplies 191,sales191@vendor191.com,germany,7.0,6.5,COD
+SUP-692,Global Lifestyle Supplies 192,sales192@vendor192.com,IND,5.0,5 stars,Advance
+SUP-693,Global Apparel Supplies 193,sales193@vendor193.com,USA,7.0,6.5,NET-30
+SUP-694,GLOBAL HOME SUPPLIES 194,sales194@vendor194.com,Germany,3.0,3.4,
+SUP-695,  Global Lifestyle Supplies 195 ,sales195@vendor195.com,IND,7.0,4.2,Net 30
+SUP-696,Global Apex Supplies 196,,Bangladesh,5.0,-1.0,Net 30
+SUP-697,Global Prime Supplies 197,sales197@vendor197.com,USA,21.0,,NET-30
+SUP-698,Global Tech Supplies 198,sales198@vendor198.com,germany,999.0,6.5,Net 30
+SUP-699,Global Apparel Supplies 199,sales199@vendor199.com,Germany,,6.5,Net 60
+SUP-700,Global Lifestyle Supplies 200,sales200@vendor200.com,China,-2.0,6.5,Net 60
+SUP-701,Global Apparel Supplies 201,sales201@vendor201.com,Germany,7.0,,
+SUP-702,Global Apex Supplies 202,sales202@vendor202.com,Vietnam,5.0,6.5,
+SUP-703,Global Tech Supplies 203,sales203@vendor203.com,Germany,14.0,6.5,NET-30
+SUP-704,Global Apparel Supplies 204,sales204@vendor204.com,IND,5.0,5 stars,Net 60
+SUP-705,Global Home Supplies 205,sales205@vendor205.com,China,3.0,3.5,COD
+SUP-706,Global Apparel Supplies 206,sales206@vendor206.com,USA,999.0,5 stars,COD
+SUP-707,Global Prime Supplies 207,sales207@vendor207.com,China,,3.8,COD
+SUP-708,Global Apparel Supplies 208,sales208@vendor208.com,Bangladesh,-2.0,3.8,
+SUP-709,Global Apex Supplies 209,sales209@vendor209.com,USA,,5 stars,Net 30
+SUP-710,Global Lifestyle Supplies 210,sales210@vendor210.com,CHINA,7.0,6.5,
+SUP-711,Global Apex Supplies 211,sales211@vendor211.com,bangladesh,21.0,5 stars,
+SUP-712,global apparel supplies 212,sales212@vendor212.com,BANGLADESH,7.0,6.5,Net 30
+SUP-713,global lifestyle supplies 213,sales213@vendor213.com,Bangladesh,14.0,5 stars,Net 30
+SUP-714,Global Prime Supplies 214,sales214@vendor214.com,INDIA,10.0,-1.0,COD
+SUP-715,Global Tech Supplies 215,sales215@vendor215.com,USA,14.0,3.3,Net 60
+SUP-716,Global Tech Supplies 216,sales216@vendor216.com,  India ,999.0,-1.0,Net 30
+SUP-717,Global Prime Supplies 217  ,sales217@vendor217.com,Germany,14.0,5 stars,
+SUP-718,Global Home Supplies 218,sales218@vendor218.com,Germany,14.0,-1.0,Net 60
+SUP-719,Global Tech Supplies 219,sales219@vendor219.com,China,10.0,6.5,NET-30
+SUP-720,Global Tech Supplies 220,none,Germany,21.0,6.5,NET-30
+SUP-721,Global Prime Supplies 221,sales221@vendor221.com,  USA ,21.0,,Net 60
+SUP-722,Global Home Supplies 222,,Vietnam,999.0,,Net 30
+SUP-723,GLOBAL HOME SUPPLIES 223,sales223@vendor223.com,Germany,10.0,-1.0,COD
+SUP-724,Global Apex Supplies 224,sales224@vendor224.com,China,5.0,-1.0,COD
+SUP-725,Global Tech Supplies 225,none,Germany,14.0,-1.0,COD
+SUP-726,Global Tech Supplies 226,sales226@vendor226.com,USA,14.0,6.5,Net 30
+SUP-727,Global Apex Supplies 227,sales227@vendor227.com,India,3.0,3.3,COD
+SUP-728,Global Home Supplies 228,sales228@vendor228.com,usa,14.0,6.5,COD
+SUP-729,Global Prime Supplies 229,sales229@vendor229.com,vietnam,,6.5,NET-30
+SUP-730,Global Tech Supplies 230,none,Bangladesh,,6.5,
+SUP-731,Global Home Supplies 231,sales231@vendor231.com,IND  ,999.0,-1.0,
+SUP-732,Global Apex Supplies 232,sales232@vendor232.com,China,999.0,-1.0,Advance
+SUP-733,global home supplies 233,sales233@vendor233.com,IND,7.0,-1.0,Net 60
+SUP-734,global home supplies 234,sales234@vendor234.com,Bangladesh,,2.8,Advance
+SUP-735,Global Apex Supplies 235,sales235@vendor235.com,Germany  ,-2.0,6.5,COD
+SUP-736,global lifestyle supplies 236,sales236@vendor236.com,India,999.0,,Advance
+SUP-737,Global Tech Supplies 237,sales237@vendor237.com,India,21.0,3.7,NET-30
+SUP-738,Global Apparel Supplies 238,sales238@vendor238.com,USA,-2.0,5 stars,NET-30
+SUP-739,global prime supplies 239  ,sales239@vendor239.com,India,5.0,,NET-30
+SUP-740,Global Lifestyle Supplies 240,sales240@vendor240.com,China,3.0,,Advance
+SUP-741,Global Home Supplies 241,invalid-email,China,21.0,6.5,Net 60
+SUP-742,Global Lifestyle Supplies 242,sales242@vendor242.com,Bangladesh,5.0,5 stars,NET-30
+SUP-743,Global Tech Supplies 243,sales243@vendor243.com,  Bangladesh ,10.0,,Advance
+SUP-744,Global Apex Supplies 244,sales244@vendor244.com,IND  ,21.0,5 stars,Net 30
+SUP-563,  Global Home Supplies 63 ,sales63@vendor63.com,Bangladesh,999.0,-1.0,Net 30
+SUP-621,Global Apex Supplies 121,sales121@vendor121.com,USA,3.0,6.5,NET-30
+SUP-662,Global Tech Supplies 162,sales162@vendor162.com,Bangladesh,7.0,6.5,Advance
+SUP-690,global home supplies 190  ,none,Vietnam,,5 stars,Net 60
+SUP-670,Global Home Supplies 170,sales170@vendor170.com,China,,6.5,Net 30
+SUP-672,Global Apex Supplies 172  ,sales172@vendor172.com,China,,5 stars,NET-30

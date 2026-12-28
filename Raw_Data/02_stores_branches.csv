@@ -1,0 +1,151 @@
+store_id,store_name,city,zone_code,store_format,opening_date,floor_area_sqft,is_active
+STR-1001,Chandigarh Galleria #1,Chandigarh,ZN-04,,12-Apr-2016,0.0,Yes
+STR-1002,Jaipur Square #2,Jaipur,ZN-07,warehouse outlet,01-11-2024,0.0,0
+STR-1003,Lucknow Hub #3,Lucknow,ZN-09,  Mall Kiosk ,2016-06-26,0.0,Active
+STR-1004,Bhopal Hub #4,Bhopal,ZN-04,Flagship,04-05-2020,4500.0,Active
+STR-1005,chandigarh central #5,Chandigarh,ZN-11,Mall Kiosk,13/08/2024,,No
+STR-1006,Bengaluru Square #6,Bengaluru,ZN-08,High Street,09/05/2024,-500.0,Closed
+STR-1007,Lucknow Square #7,Lucknow  ,ZN-03,Mall Kiosk,2020-04-25,8000.0,No
+STR-1008,Jaipur Galleria #8,Jaipur,ZN-06,high street,09-10-2021,1200.0,Active
+STR-1009,Mumbai Central #9,Mumbai,ZN-08,High Street,12-May-2022,1200.0,Active
+STR-1010,Kochi Galleria #10,Kochi,ZN-10,Express,2020-06-22,0.0,0
+STR-1011,Delhi Hub #11,Delhi,ZN-17,warehouse outlet,2018-09-01,4500.0,Y
+STR-1012,Mumbai Central #12,Mumbai,ZN-13,Flagship,01-Mar-2024,4500.0,Yes
+STR-1013,Delhi Hub #13,delhi,ZN-08,Warehouse Outlet,2017/11/12 00:00:00,8000.0,1
+STR-1014,hyderabad square #14  ,Hyderabad,ZN-10,High Street  ,10-Jun-2018,1200.0,Active
+STR-1015,Lucknow Central #15,Lucknow,ZN-18,Express,2016-06-11,-500.0,Yes
+STR-1016,Ahmedabad Central #16,AHMEDABAD,ZN-18,Express,25-Apr-2022,1200.0,Yes
+STR-1017,Chandigarh Central #17,Chandigarh,ZN-04,High Street,11-May-2019,0.0,
+STR-1018,chennai hub #18,Chennai,ZN-02,High Street,13/01/2017,0.0,Yes
+STR-1019,bhopal plaza #19,Bhopal,ZN-12,Express,2022/07/13 00:00:00,-500.0,1
+STR-1020,Surat Plaza #20,Surat,ZN-08,Express,2017/10/27 00:00:00,,Active
+STR-1021,Hyderabad Plaza #21,hyderabad,ZN-15,High Street,2019-12-03,4500.0,No
+STR-1022,Bengaluru Central #22,Bengaluru  ,ZN-07,Express  ,23/12/2018,1200.0,0
+STR-1023,Pune Square #23,Pune,ZN-03,Warehouse Outlet,2023/06/13 00:00:00,4500.0,1
+STR-1024,Lucknow Square #24,Lucknow,ZN-07,Warehouse Outlet,17/05/2019,8000.0,Y
+STR-1025,Chennai Square #25,Chennai,ZN-17,Flagship,2023/06/12 00:00:00,0.0,Closed
+STR-1026,Surat Hub #26,,ZN-19,Warehouse Outlet,15-Jun-2022,2500.0,Active
+STR-1027,Surat Hub #27,Surat,ZN-04,High Street,2021/02/12 00:00:00,2500.0,
+STR-1028,Chennai Square #28,Chennai,ZN-08,high street,2023-02-24,4500.0,Closed
+STR-1029,Pune Hub #29,Pune  ,ZN-11,high street,2022/01/31 00:00:00,8000.0,Active
+STR-1030,Ahmedabad Hub #30,ahmedabad,ZN-08,High Street,2019-01-22,8000.0,Closed
+STR-1031,Bengaluru Galleria #31,Bengaluru,ZN-15,WAREHOUSE OUTLET,01-14-2018,1200.0,Active
+STR-1032,Chandigarh Central #32,CHANDIGARH,ZN-03,Flagship,04/10/2024,0.0,Y
+STR-1033,Indore Square #33,Indore,ZN-06,Flagship,06-28-2019,1200.0,Y
+STR-1034,Indore Square #34,Indore,ZN-07,Flagship,17/06/2016,4500.0,Closed
+STR-1035,Bengaluru Square #35,Bengaluru,ZN-17,express,18-Apr-2023,4500.0,Closed
+STR-1036,Kolkata Galleria #36,Kolkata,ZN-01,Mall Kiosk,2021/07/17 00:00:00,,
+STR-1037,jaipur hub #37,Jaipur,ZN-08,Warehouse Outlet,09-29-2023,8000.0,
+STR-1038,Chennai Central #38,Chennai,ZN-10,Warehouse Outlet,2018-10-26,2500.0,Active
+STR-1039,Chennai Galleria #39,Chennai,ZN-08,Express,0000-00-00,2500.0,
+STR-1040,Ahmedabad Central #40,Ahmedabad,ZN-15,Flagship,27/10/2019,2500.0,Y
+STR-1041,Jaipur Square #41,Jaipur,ZN-14,Mall Kiosk  ,10-19-2022,-500.0,Y
+STR-1042,Bengaluru Central #42,bengaluru,ZN-08,Warehouse Outlet,12-Dec-2017,-500.0,Active
+STR-1043,  Pune Plaza #43 ,Pune,ZN-04,Mall Kiosk,02-08-2022,2500.0,
+STR-1044,  Ahmedabad Hub #44 ,Ahmedabad,ZN-03,Flagship,15/09/2022,1200.0,
+STR-1045,Jaipur Plaza #45,Jaipur,ZN-19,Mall Kiosk,12-16-2020,4500.0,Closed
+STR-1046,Bhopal Central #46,Bhopal,ZN-04,High Street,2016/05/30 00:00:00,8000.0,Yes
+STR-1047,Hyderabad Galleria #47,Hyderabad,ZN-09,express  ,2022/02/27 00:00:00,2500.0,Y
+STR-1048,Chandigarh Galleria #48,Chandigarh,ZN-05,Warehouse Outlet,2021-08-03,0.0,No
+STR-1049,Indore Square #49,Indore,ZN-14,Express,2019/10/24 00:00:00,,
+STR-1050,Surat Plaza #50,Surat,ZN-11,Warehouse Outlet,2018/02/11 00:00:00,0.0,Yes
+STR-1051,Bengaluru Central #51,Bengaluru,ZN-17,Express,2022/08/14 00:00:00,4500.0,Y
+STR-1052,Bhopal Square #52,  Bhopal ,ZN-11,Mall Kiosk,2023-07-25,,
+STR-1053,bengaluru central #53,Bengaluru,,express,11-May-2019,1200.0,1
+STR-1054,hyderabad hub #54,hyderabad,ZN-15,High Street,02-25-2023,4500.0,Active
+STR-1055,Pune Hub #55,Pune,ZN-16,,2017/03/12 00:00:00,2500.0,No
+STR-1056,Indore Galleria #56,Indore,ZN-08,Express,2022/10/22 00:00:00,,Yes
+STR-1057,Lucknow Central #57,Lucknow,ZN-12,Mall Kiosk,2024/03/18 00:00:00,2500.0,No
+STR-1058,Kochi Central #58,Kochi,ZN-11,High Street  ,04-16-2017,8000.0,Closed
+STR-1059,Bhopal Plaza #59,Bhopal,ZN-19,Warehouse Outlet,2020-03-01,1200.0,No
+STR-1060,Ahmedabad Square #60,Ahmedabad,ZN-04,Express,02-02-2017,2500.0,Yes
+STR-1061,Kochi Hub #61  ,Kochi,ZN-12,Warehouse Outlet,2018-06-08,8000.0,Active
+STR-1062,Chandigarh Central #62,Chandigarh,ZN-19,Express,11-Sep-2022,1200.0,Yes
+STR-1063,Chennai Galleria #63,Chennai,ZN-05,HIGH STREET,2017-06-16,-500.0,Y
+STR-1064,Ahmedabad Square #64,Ahmedabad,ZN-15,High Street  ,2024/09/21 00:00:00,4500.0,Y
+STR-1065,Ahmedabad Central #65,Ahmedabad,,Warehouse Outlet,2020-12-21,1200.0,Y
+STR-1066,Bhopal Square #66,Bhopal,ZN-19,Warehouse Outlet,20/04/2023,,
+STR-1067,Delhi Hub #67,Delhi,ZN-03,Mall Kiosk,2016/12/15 00:00:00,1200.0,Yes
+STR-1068,Chennai Central #68,Chennai,ZN-18,Mall Kiosk,03-Jul-2019,4500.0,Yes
+STR-1069,Lucknow Central #69,LUCKNOW,ZN-888,Warehouse Outlet,11-Oct-2023,4500.0,Active
+STR-1070,Pune Plaza #70,PUNE,ZN-14,high street,2021/02/01 00:00:00,4500.0,Closed
+STR-1071,Chennai Central #71,Chennai,ZN-07,  Express ,19/06/2024,-500.0,No
+STR-1072,Chennai Hub #72,Chennai,ZN-11,  Mall Kiosk ,05-06-2017,1200.0,Closed
+STR-1073,Lucknow Hub #73,Lucknow,ZN-13,Mall Kiosk,16-Dec-2023,0.0,Y
+STR-1074,Pune Plaza #74,Pune,ZN-10,Mall Kiosk,2024-05-12,4500.0,1
+STR-1075,Chennai Plaza #75,Chennai,ZN-07,High Street,11-Dec-2017,-500.0,0
+STR-1076,Bhopal Hub #76,  Bhopal ,ZN-19,Flagship  ,18-Jul-2019,2500.0,Closed
+STR-1077,Ahmedabad Central #77,Ahmedabad,ZN-07,Flagship,2022-03-20,,1
+STR-1078,Mumbai Hub #78,Mumbai,ZN-08,High Street,08-Dec-2023,8000.0,Closed
+STR-1079,Chennai Square #79,Chennai,ZN-09,Warehouse Outlet  ,02-12-2024,,1
+STR-1080,Chandigarh Square #80,NULL,,Express,14/04/2024,0.0,1
+STR-1081,  Delhi Square #81 ,delhi,ZN-10,Express,2017/02/18 00:00:00,-500.0,Yes
+STR-1082,Pune Plaza #82,Pune,ZN-12,Warehouse Outlet,2023/08/02 00:00:00,0.0,No
+STR-1083,Indore Hub #83,Indore,ZN-13,Mall Kiosk,21/08/2021,-500.0,No
+STR-1084,Ahmedabad Hub #84,Ahmedabad,ZN-17,Warehouse Outlet,2017-08-26,,0
+STR-1085,Surat Galleria #85,Surat  ,ZN-04,  Warehouse Outlet ,06-Jan-2024,0.0,Closed
+STR-1086,Delhi Central #86,delhi,ZN-10,Flagship,2018-08-31,4500.0,0
+STR-1087,Hyderabad Central #87,Hyderabad,ZN-07,Flagship,09-02-2020,2500.0,Yes
+STR-1088,Kolkata Central #88,Kolkata,ZN-03,Express,13/11/2019,2500.0,1
+STR-1089,DELHI CENTRAL #89,Delhi,,High Street,2024-09-14,8000.0,0
+STR-1090,Chennai Hub #90,Chennai,ZN-04,high street  ,16-Feb-2020,8000.0,No
+STR-1091,Kolkata Galleria #91,Kolkata  ,ZN-04,Mall Kiosk,2016-11-23,4500.0,Y
+STR-1092,Chandigarh Square #92,Chandigarh,ZN-19,Flagship,21-Jul-2020,4500.0,Yes
+STR-1093,Lucknow Galleria #93,Lucknow,ZN-05,EXPRESS,13-Aug-2023,8000.0,Y
+STR-1094,Chennai Plaza #94,CHENNAI,ZN-09,Warehouse Outlet,11-23-2023,8000.0,Y
+STR-1095,Jaipur Plaza #95,  Jaipur ,ZN-04,Express,2019/04/04 00:00:00,4500.0,1
+STR-1096,Lucknow Hub #96,Lucknow  ,ZN-03,Flagship,26-Sep-2016,4500.0,1
+STR-1097,Indore Central #97,Indore,ZN-05,High Street,07-Nov-2020,-500.0,No
+STR-1098,Bengaluru Square #98,Bengaluru,ZN-19,High Street  ,25-May-2019,-500.0,No
+STR-1099,Chandigarh Hub #99,Chandigarh,ZN-07,WAREHOUSE OUTLET,2024/08/07 00:00:00,-500.0,Active
+STR-1100,Kolkata Galleria #100,Kolkata,ZN-18,mall kiosk,08-11-2017,4500.0,Closed
+STR-1101,Bhopal Plaza #101,Bhopal,ZN-18,mall kiosk,08/09/2020,2500.0,0
+STR-1102,Mumbai Square #102,Mumbai,ZN-02,Mall Kiosk,26-Feb-2019,8000.0,Active
+STR-1103,Kolkata Hub #103,Kolkata  ,ZN-04,Warehouse Outlet,28/03/2019,1200.0,Active
+STR-1104,Lucknow Central #104,Lucknow,ZN-17,High Street,02-Jul-2020,-500.0,No
+STR-1105,Lucknow Square #105,Lucknow,ZN-11,Warehouse Outlet,2021-09-08,,
+STR-1106,chennai square #106,Chennai,ZN-19,Express,14/09/2024,-500.0,Yes
+STR-1107,Ahmedabad Hub #107,Ahmedabad,ZN-11,Flagship,2020/09/11 00:00:00,2500.0,Closed
+STR-1108,Kolkata Galleria #108,Kolkata,ZN-06,Warehouse Outlet,02-25-2021,-500.0,No
+STR-1109,Kochi Hub #109,Kochi  ,ZN-07,Warehouse Outlet,28/09/2023,0.0,No
+STR-1110,Mumbai Galleria #110,Mumbai,ZN-10,High Street,2024-01-04,1200.0,Active
+STR-1111,Chandigarh Hub #111,Chandigarh,ZN-08,Express,03/08/2016,1200.0,No
+STR-1112,Kolkata Central #112,KOLKATA,ZN-10,express,03-30-2023,1200.0,Yes
+STR-1113,Mumbai Central #113,Mumbai,ZN-10,Express,15/05/2022,-500.0,
+STR-1114,Chandigarh Central #114,Chandigarh,ZN-09,Warehouse Outlet  ,22/01/2024,2500.0,Yes
+STR-1115,Chennai Galleria #115,NULL,ZN-13,express,08-22-2018,8000.0,Y
+STR-1116,Chandigarh Plaza #116,Chandigarh,ZN-10,High Street,14/02/2020,-500.0,Y
+STR-1117,Jaipur Galleria #117  ,  Jaipur ,ZN-15,High Street,03-Dec-2021,0.0,
+STR-1118,Indore Square #118,  Indore ,ZN-02,  Flagship ,2021-01-31,2500.0,Y
+STR-1119,Surat Hub #119,Surat,ZN-16,Warehouse Outlet,09-May-2016,4500.0,1
+STR-1120,Chandigarh Square #120,Chandigarh,ZN-12,Warehouse Outlet,30/04/2017,2500.0,
+STR-1121,Kolkata Central #121,Kolkata,ZN-05,Flagship,03/02/2019,2500.0,Yes
+STR-1122,Pune Plaza #122,Pune,ZN-15,High Street,08-17-2018,-500.0,1
+STR-1123,Chandigarh Galleria #123,Chandigarh,ZN-17,Warehouse Outlet,24-Jun-2018,8000.0,0
+STR-1124,Kochi Galleria #124,Kochi,ZN-14,Warehouse Outlet,30/07/2020,2500.0,Closed
+STR-1125,Hyderabad Central #125  ,Hyderabad,ZN-09,High Street,2018/04/12 00:00:00,4500.0,Active
+STR-1126,Bhopal Plaza #126,Bhopal,ZN-11,High Street,05-26-2019,1200.0,Closed
+STR-1127,Ahmedabad Galleria #127,Ahmedabad,ZN-04,Mall Kiosk,11/04/2023,4500.0,1
+STR-1128,Mumbai Square #128,Mumbai,ZN-09,High Street,2022/03/16 00:00:00,-500.0,
+STR-1129,Bengaluru Square #129,BENGALURU,ZN-12,Flagship,24/11/2017,2500.0,Y
+STR-1130,Kochi Square #130,Kochi,ZN-05,Flagship  ,02-07-2016,2500.0,Yes
+STR-1131,JAIPUR PLAZA #131,Jaipur,,Warehouse Outlet,23/07/2023,8000.0,No
+STR-1132,Chandigarh Central #132,CHANDIGARH  ,ZN-03,Mall Kiosk  ,01/05/2023,,
+STR-1133,Chennai Galleria #133  ,Chennai,ZN-02,Warehouse Outlet,2016/10/31 00:00:00,0.0,0
+STR-1134,  Pune Central #134 ,Pune,ZN-05,  High Street ,2023/09/24 00:00:00,0.0,Active
+STR-1135,Kolkata Plaza #135  ,  Kolkata ,ZN-04,Express,0000-00-00,8000.0,
+STR-1136,Kolkata Central #136,kolkata,ZN-09,High Street,2017/02/22 00:00:00,2500.0,Y
+STR-1137,Kochi Square #137,  Kochi ,ZN-04,Warehouse Outlet,2018/09/21 00:00:00,-500.0,Active
+STR-1138,Ahmedabad Central #138,Ahmedabad,ZN-04,High Street,07-08-2017,4500.0,1
+STR-1139,Pune Hub #139,Pune,ZN-11,High Street,2019-04-08,0.0,
+STR-1140,kochi galleria #140,Kochi,ZN-07,Express  ,2020/11/30 00:00:00,,Closed
+STR-1141,Jaipur Square #141,Jaipur,ZN-02,High Street,01-12-2020,0.0,Closed
+STR-1142,Delhi Plaza #142,Delhi,ZN-01,HIGH STREET,2017-02-07,4500.0,Y
+STR-1143,Bhopal Galleria #143,Bhopal,ZN-05,Mall Kiosk,2019-11-27,4500.0,1
+STR-1144,Surat Square #144,Surat,ZN-08,Warehouse Outlet,2021/10/14 00:00:00,2500.0,Closed
+STR-1145,  Mumbai Galleria #145 ,mumbai,,Flagship,29-May-2018,2500.0,Closed
+STR-1101,BHOPAL PLAZA #101 ,Bhopal,ZN-18,mall kiosk,08/09/2020,2500.0,0
+STR-1030,AHMEDABAD HUB #30 ,ahmedabad,ZN-08,High Street,2019-01-22,8000.0,Closed
+STR-1090,CHENNAI HUB #90 ,Chennai,ZN-04,high street  ,16-Feb-2020,8000.0,No
+STR-1091,KOLKATA GALLERIA #91 ,Kolkata  ,ZN-04,Mall Kiosk,2016-11-23,4500.0,Y
+STR-1118,INDORE SQUARE #118 ,  Indore ,ZN-02,  Flagship ,2021-01-31,2500.0,Y
